@@ -5,20 +5,20 @@ The decision to follow this process was following the steps in Chapter 8. In thi
 Details of all items used:
 Google Sheets was used
 
-# # Problem statement:
+# Problem statement:
 The objective of doing this work is to demonstrate my level of learning in the last weeks of college.
 
-Methodology:
+# Methodology:
 It began with the graphs, knowing the positions of each number and operation to be done. From there the names and digits of each cell began to be distributed, whether for the sale of cars or the salary of employees. After that, he began to make the formulas and thus reach the end of the work.
 
-Results:
+# Results:
 The final result will be left in the documentation folder
 
-Conclusion:
+# Conclusion:
 In conclusion, this work had a positive ending, for the reason that the result I was waiting for was how it turned out.
 
-Future work:
+# Future work:
 In the future, I hope to continue using Google Sheets to continue improving and to achieve better results than I have done for this task.
 
-References:
+# References:
 No references were used
